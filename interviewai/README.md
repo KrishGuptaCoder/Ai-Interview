@@ -154,6 +154,4 @@ This creates a `build/` folder you can deploy to Vercel, Netlify, or GitHub Page
 - **localStorage** — Data persistence
 - **CSS-in-JS** — Inline styles + global CSS
 
----
 
-Made with ❤️ using React + Anthropic Claude API
