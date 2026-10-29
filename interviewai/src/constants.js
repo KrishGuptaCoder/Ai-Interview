@@ -15,7 +15,7 @@ export const MAX_QUESTIONS = 5;
 
 // ⚠️  IMPORTANT: Replace with your free Groq API key
 // Get one free at https://console.groq.com → API Keys → Create Key
-export const GROQ_API_KEY = 'YOUR_GROQ_API_KEY_HERE';
+export const GROQ_API_KEY = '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';
 
 // Groq model to use (free & very fast)
 export const GROQ_MODEL = 'llama-3.3-70b-versatile';
